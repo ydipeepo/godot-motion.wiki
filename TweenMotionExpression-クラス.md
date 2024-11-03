@@ -266,7 +266,7 @@ Tween アニメーションを構成するためのメソッドを含むクラ�
 
 <br />
 
-### `from`
+### `to`
 <sup>`(value: Variant) -> TweenMotionExpression`</sup>
 
 このアニメーションの最終位置を設定します。
