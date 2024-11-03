@@ -5,6 +5,8 @@
 
 <br />
 
+## 目次
+
 **[メソッド](#メソッド)**
 
 * [`preset`](#preset) <sup>**virtual**</sup> <sup>**override**</sup>
