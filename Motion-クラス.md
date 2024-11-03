@@ -24,14 +24,14 @@ XDUT Motion の起点となるクラスです。
 <br />
 
 ### `spring`
-<sup><code>(object: Node, property_name: String, cancel: Cancel = null) -> [SpringMotionExpression](./SpringMotionExpression-クラス)</code></sup>
+<sup><code>(object: Node, property_name: String, cancel: Cancel = null) -> [SpringMotionExpression](./SpringMotionExpression-クラス)</code></sup> <sup>**static**</sup>
 
 プロパティに対しバネ (減衰振動) アニメーションをスケジュールします。
 
 <br />
 
 ### `spring_method`
-<sup><code>(object: Node, method_name: String, cancel: Cancel = null) -> [SpringMotionExpression](./SpringMotionExpression-クラス)</code></sup>
+<sup><code>(object: Node, method_name: String, cancel: Cancel = null) -> [SpringMotionExpression](./SpringMotionExpression-クラス)</code></sup> <sup>**static**</sup>
 
 メソッドに対しバネ (減衰振動) アニメーションをスケジュールします。
 
@@ -43,14 +43,14 @@ XDUT Motion の起点となるクラスです。
 <br />
 
 ### `glide`
-<sup><code>(object: Node, property_name: String, cancel: Cancel = null) -> [GlideMotionExpression](./GlideMotionExpression-クラス)</code></sup>
+<sup><code>(object: Node, property_name: String, cancel: Cancel = null) -> [GlideMotionExpression](./GlideMotionExpression-クラス)</code></sup> <sup>**static**</sup>
 
 プロパティに対し滑走 (指数関数減衰) アニメーションをスケジュールします。
 
 <br />
 
 ### `glide_method`
-<sup><code>(object: Node, method_name: String, cancel: Cancel = null) -> [GlideMotionExpression](./GlideMotionExpression-クラス)</code></sup>
+<sup><code>(object: Node, method_name: String, cancel: Cancel = null) -> [GlideMotionExpression](./GlideMotionExpression-クラス)</code></sup> <sup>**static**</sup>
 
 メソッドに対し滑走 (指数関数減衰) アニメーションをスケジュールします。
 
@@ -62,7 +62,7 @@ XDUT Motion の起点となるクラスです。
 <br />
 
 ### `tween`
-<sup><code>(object: Node, property_name: String, cancel: Cancel = null) -> [TweenMotionExpression](./TweenMotionExpression-クラス)</code></sup>
+<sup><code>(object: Node, property_name: String, cancel: Cancel = null) -> [TweenMotionExpression](./TweenMotionExpression-クラス)</code></sup> <sup>**static**</sup>
 
 プロパティに対し Tween アニメーションをスケジュールします。
 
@@ -72,7 +72,7 @@ XDUT Motion の起点となるクラスです。
 <br />
 
 ### `tween_method`
-<sup><code>(object: Node, method_name: String, cancel: Cancel = null) -> [TweenMotionExpression](./TweenMotionExpression-クラス)</code></sup>
+<sup><code>(object: Node, method_name: String, cancel: Cancel = null) -> [TweenMotionExpression](./TweenMotionExpression-クラス)</code></sup> <sup>**static**</sup>
 
 メソッドに対し Tween アニメーションをスケジュールします。
 
@@ -87,14 +87,14 @@ XDUT Motion の起点となるクラスです。
 <br />
 
 ### `cancel`
-<sup><code>(object: Node, property_name: String, cancel: Cancel = null) -> [CancelMotionExpression](./CancelMotionExpression-クラス)</code></sup>
+<sup><code>(object: Node, property_name: String, cancel: Cancel = null) -> [CancelMotionExpression](./CancelMotionExpression-クラス)</code></sup> <sup>**static**</sup>
 
 プロパティに対しアクティブになっているアニメーションをキャンセルします。
 
 <br />
 
 ### `cancel_method`
-<sup><code>(object: Node, method_name: String, cancel: Cancel = null) -> [CancelMotionExpression](./CancelMotionExpression-クラス)</code></sup>
+<sup><code>(object: Node, method_name: String, cancel: Cancel = null) -> [CancelMotionExpression](./CancelMotionExpression-クラス)</code></sup> <sup>**static**</sup>
 
 メソッドに対しアクティブになっているアニメーションをキャンセルします。
 
