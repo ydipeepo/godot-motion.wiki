@@ -58,7 +58,7 @@
 <br />
 
 ### `at`
-<sup>`(value: Variant) -> CancelMotionExpression`</sup> <sup>**virtual**</sup> <sup>**override**</sup>
+<sup>`(value: Variant) -> CancelMotionExpression`</sup>
 
 終点を設定します。
 
