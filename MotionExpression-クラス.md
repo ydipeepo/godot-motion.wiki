@@ -58,6 +58,16 @@
 
 <br />
 
+### `preset`
+<sup>`(value: String) -> MotionExpression`</sup> <sup>**virtual**</sup>
+
+このアニメーションに対しプリセットを適用します。
+
+> [!TIP]
+> 設定はプリセットで上書きされます。
+
+<br />
+
 ### `delay`
 <sup>`(value: float) -> MotionExpression`</sup> <sup>**virtual**</sup>
 
