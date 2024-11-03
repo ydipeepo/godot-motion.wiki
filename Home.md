@@ -1,52 +1,20 @@
-Godot 3 用のアニメーションアドオンです。
+## クラス一覧
 
-<br /><br /><br />
+* [Motion](./motion-クラス)
+* [MotionExpression](./motionexpression-クラス)
+* [SpringMotionExpression](./springmotionexpression-クラス)
+* [GlideMotionExpression](./glidemotionexpression-クラス)
+* [TweenMotionExpression](./tweenmotionexpression-クラス)
+* [CancelMotionExpression](./cancelmotionexpression-クラス)
 
-## Advantages
+## ノード一覧
 
-分かりやすく Tween と比較していくつかの便利な特徴があります。
+* [MotionPresetBank](./motionpresetbank-ノード)
 
-<br /><br />
+## リソース一覧
 
-#### アニメーションとアニメーションの境目を意識する必要がない
-
-アニメーションの状態として経過時間以外に速度等の内部的な情報を持つため、<br />
-任意のタイミングで任意のアニメーションを滑らかに繋げていくことができます。
-
-* もちろん急激な変化をつけることもできます。
-
-<br />
-
-#### アニメーションの終了を意識する必要が無い
-
-アニメーションを開始してしまえば後はアドオンがすべて管理するので、<br />
-完了までの面倒を見る必要がなく、必要なその場その場で<br />
-ゲームの状態に合わせたアニメーションを簡単に付けることができます。
-
-* UI やカメラの制御と相性がいいです。
-
-<br />
-
-#### より簡単に扱える
-
-(設計によるものですが、) メソッドチェーンで簡単に新たなアニメーションをスケジュールすることができます。<br />
-また `.start()` のようなキックも不要で、何らかのアニメーションのためのノードを保持する必要もありません。
-
-* すべての操作が `Motion` シングルトンから始まります。
-
-<br /><br /><br />
-
-## Installation
-
-いくつかのデモシーンが含まれますので確認する場合はリポジトリをクローンして Godot Engine で直接開いてください。
-あなたのプロジェクトで使うには:
-
-1. `res://addons/godot-motion` ディレクトリを丸ごとあなたのプロジェクトディレクトリにコピーします。
-2. `Motion` アドオンを有効化します。
-3. 書く。
-
-<br /><br />
-
-#### 削除するには...
-
-`Motion` アドオンを無効化し、`godot-motion` ディレクトリをあなたのプロジェクトから削除します。
+* [MotionPreset](./motionpreset-リソース)
+* [SpringMotionPreset](./springmotionpreset-リソース)
+* [GlideMotionPreset](./glidemotionpreset-リソース)
+* [TweenMotionPreset](./tweenmotionpreset-リソース)
+* [CancelMotionPreset](./cancelmotionpreset-リソース)
