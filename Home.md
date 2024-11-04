@@ -2,7 +2,7 @@
 
 ## クラス一覧
 
-XDUT Motion は以下のクラスを定義します。
+XDUT Motion は以下のクラスを公開します。
 
 * [`Motion`](./motion-クラス)
 * [`MotionExpression`](./motionexpression-クラス)
@@ -15,7 +15,7 @@ XDUT Motion は以下のクラスを定義します。
 
 ## ノード一覧
 
-XDUT Motion は以下のノードを定義します。
+XDUT Motion は以下のノードを公開します。
 
 * [`MotionPresetBank`](./motionpresetbank-ノード)
 
@@ -23,7 +23,7 @@ XDUT Motion は以下のノードを定義します。
 
 ## リソース一覧
 
-XDUT Motion は以下のリソースを定義します。
+XDUT Motion は以下のリソースを公開します。
 
 * [`MotionPreset`](./motionpreset-リソース)
 * [`SpringMotionPreset`](./springmotionpreset-リソース)
