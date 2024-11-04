@@ -87,7 +87,7 @@
 ### `set_rest_delta`
 <sup>`(value: float) -> GlideMotionExpression`</sup>
 
-このアニメーションの休止デルタを設定します。
+このアニメーションを休止させる位置デルタを設定します。
 
 > [!TIP]
 > 省略すると `0.01` になります。
