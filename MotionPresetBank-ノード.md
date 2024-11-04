@@ -29,7 +29,10 @@
 
 > [!TIP]
 > 以下の [`MotionPreset`](./motionpreset-リソース.md) 派生を複数登録できます。
+>
 > * [`SpringMotionPreset`](./springmotionpreset-リソース)
 > * [`GlideMotionPreset`](./glidemotionpreset-リソース)
 > * [`TweenMotionPreset`](./tweenmotionpreset-リソース)
 > * [`CancelMotionPreset`](./cancelmotionpreset-リソース)
+
+<br />
