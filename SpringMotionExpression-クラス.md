@@ -97,7 +97,7 @@
 <br />
 
 ### `set_rest_delta`
-<sup>`(value: float) -> GlideMotionExpression`</sup>
+<sup>`(value: float) -> SpringMotionExpression`</sup>
 
 このアニメーションを休止させる位置デルタを設定します。
 
@@ -107,7 +107,7 @@
 <br />
 
 ### `set_rest_speed`
-<sup>`(value: float) -> GlideMotionExpression`</sup>
+<sup>`(value: float) -> SpringMotionExpression`</sup>
 
 このアニメーションを休止させる速度を設定します。
 
@@ -117,7 +117,7 @@
 <br />
 
 ### `limit_overdamping`
-<sup>`(value := true) -> GlideMotionExpression`</sup>
+<sup>`(value := true) -> SpringMotionExpression`</sup>
 
 このアニメーションが過減衰とならないよう制限します。
 
@@ -127,9 +127,41 @@
 <br />
 
 ### `limit_overshooting`
-<sup>`(value := true) -> GlideMotionExpression`</sup>
+<sup>`(value := true) -> SpringMotionExpression`</sup>
 
 このアニメーションがオーバーシュートしないよう制限します。
 
 > [!TIP]
 > 省略すると `false` になります。
+
+<br />
+
+### `from`
+<sup>`(value: Variant) -> SpringMotionExpression`</sup>
+
+このアニメーションの初期位置を設定します。
+
+> [!TIP]
+> 省略するとアニメーション開始直後の位置になります。
+
+<br />
+
+### `to`
+<sup>`(value: Variant, auto_prefer := true) -> SpringMotionExpression`</sup>
+
+このアニメーションの最終位置を設定します。
+
+> [!TIP]
+> 省略するとアニメーション開始直後の位置になります。
+
+<br />
+
+### `by`
+<sup>`(value: Variant, auto_prefer := true) -> SpringMotionExpression`</sup>
+
+このアニメーションの初期速度を設定します。
+
+> [!TIP]
+> 省略するとアニメーション開始直後の速度になります。
+
+<br />
